@@ -60,3 +60,5 @@ chiptune and the original's timbre is only heard in the digi hits.
   (6 fractal frames), so they are lower resolution than the browser version.
 * The title-card colour sweep briefly passes through dark colours, so letters can blink out for a moment.
 * It has been tested in VICE 3.9 x64sc (PAL, 6581) only. It has not been tried on real hardware.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
