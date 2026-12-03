@@ -62,3 +62,5 @@ chiptune and the original's timbre is only heard in the digi hits.
 * It has been tested in VICE 3.9 x64sc (PAL, 6581) only. It has not been tried on real hardware.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
